@@ -5,7 +5,7 @@ import handTrack_module as htm
 
 wCam, hCam = 640, 480
 
-folderPath = 'C:/Users/Acer/OneDrive/Pictures/karina'
+folderPath = 'path'
 myList = os.listdir(folderPath)
 overlayList = []
 for imgPath in myList:
